@@ -64,6 +64,15 @@
         "image": "https://assets.dmagstatic.com/wp-content/uploads/2026/11/we-are-1976-kaweco-fountain-pens.webp",
         "sponsored": false,
         "sponsorBlurb": ""
+      },
+      {
+        "name": "Stargazer Laundry Soap Plus",
+        "vendor": "Buff City Soap",
+        "price": "$22",
+        "buyUrl": "https://buffcitysoap.com/collections/laundry-soap-plus",
+        "image": "https://assets.dmagstatic.com/wp-content/uploads/2026/11/Laundry-Soap-Plus_Stargazer.webp",
+        "sponsored": true,
+        "sponsorBlurb": ""
       }
     ]
   },
@@ -132,15 +141,6 @@
         "image": "https://assets.dmagstatic.com/wp-content/uploads/2026/11/Al-Biernats-Gift-Guide-Photo-.webp",
         "sponsored": true,
         "sponsorBlurb": "Treat the food lover on your list to a gift worth savoring! For every $250 in Al Biernat’s gift cards you purchase, you’ll receive a 10% bonus gift card to enjoy in 2027. Share an unforgettable dining experience this holiday season! Gratuity not included and in-store purchases only."
-      },
-      {
-        "name": "Stargazer Laundry Soap Plus",
-        "vendor": "Buff City Soap",
-        "price": "$22",
-        "buyUrl": "https://buffcitysoap.com/collections/laundry-soap-plus",
-        "image": "https://assets.dmagstatic.com/wp-content/uploads/2026/11/Laundry-Soap-Plus_Stargazer.webp",
-        "sponsored": true,
-        "sponsorBlurb": ""
       }
     ]
   },

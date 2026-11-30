@@ -4,11 +4,11 @@ import { createStructuredData, priceNumber, isBuyUrl } from "@/data/gift-seo";
 
 describe("Clean by category data", () => {
   it("preserves the selected rows and includes Al Biernat's", () => {
-    expect(sections.map((s) => s.groups.reduce((n, g) => n + g.products.length, 0))).toEqual([7, 8, 6, 7, 12, 5, 10]);
+    expect(sections.map((s) => s.groups.reduce((n, g) => n + g.products.length, 0))).toEqual([8, 7, 6, 7, 12, 5, 10]);
     expect(sections.flatMap((s) => s.groups.flatMap((g) => g.products)).some((p) => p.vendor.trim() === "Al Biernat's")).toBe(true);
   });
   it("uses the five sponsored selections in the sheet", () => {
-    expect(sections.flatMap((s) => s.groups.flatMap((g) => g.products)).filter((p) => p.sponsored).map((p) => p.vendor)).toEqual(["Sunsoak", "The Do Cut and Color", "Canyon Ranch Wellness ", "Uncle Julio's ", "Al Biernat's ", "Buff City Soap", "Netflix House"]);
+    expect(sections.flatMap((s) => s.groups.flatMap((g) => g.products)).filter((p) => p.sponsored).map((p) => p.vendor)).toEqual(["Sunsoak", "Buff City Soap", "The Do Cut and Color", "Canyon Ranch Wellness ", "Uncle Julio's ", "Al Biernat's ", "Netflix House"]);
   });
   it("preserves supplied names, vendors and price wording", () => {
     const products = sections.flatMap((s) => s.groups.flatMap((g) => g.products));
