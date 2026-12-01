@@ -106,7 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: import.meta.env.DEV ? appCss : absoluteAssetUrl(appCss),
       },
-      { rel: "icon", href: absoluteAssetUrl("/favicon.ico"), type: "image/x-icon" },
+      { rel: "icon", href: absoluteAssetUrl("/favicon.png"), type: "image/png" },
     ],
   }),
   shellComponent: RootShell,

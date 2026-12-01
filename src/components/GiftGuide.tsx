@@ -4,6 +4,8 @@ import { sections, type ImageGroup, type Product, type Section } from "@/data/gi
 import { isBuyUrl } from "@/data/gift-seo";
 import { AdSlot } from "@/components/AdSlot";
 import { Fragment } from "react";
+import presenterLogo from "@/assets/al-biernats-restaurants-logo.asset.json";
+import { absoluteAssetUrl } from "@/data/asset-urls";
 
 function useReveal() {
   useEffect(() => {
@@ -58,9 +60,15 @@ export function GiftGuide() {
     <SponsorContext.Provider value={{ open, setOpen }}>
       <div className={`room-${active} velvet font-serif text-cream transition-[background-color] duration-1000 ease-in-out`}>
         <header className="guide-banner px-4 py-6 md:px-12">
-          <div className="mx-auto max-w-7xl">
+          <div className="mx-auto flex max-w-7xl flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
+            <div className="min-w-0">
             <h1 className="reveal font-display text-4xl font-[200] uppercase leading-none md:text-6xl">Holiday Gift Guide</h1>
             <p className="reveal mt-2 text-lg font-light italic text-cream/85">Considered holiday gifts for everyone on your list.</p>
+            </div>
+            <div className="reveal flex shrink-0 flex-col gap-2">
+              <p className="font-label text-xs text-cream/85">Presented by</p>
+              <img src={absoluteAssetUrl(presenterLogo.url)} alt="Al Biernat’s Restaurants" width={1920} height={639} className="block h-auto w-60 max-w-full" decoding="async" />
+            </div>
           </div>
         </header>
         <nav aria-label="Gift categories" className="sticky top-0 z-40 h-12 border-y border-cream/20 bg-background/90 px-4 backdrop-blur md:px-12">
