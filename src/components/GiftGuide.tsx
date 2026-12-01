@@ -67,7 +67,11 @@ export function GiftGuide() {
             </div>
             <div className="reveal flex shrink-0 flex-col gap-2">
               <p className="font-label text-xs text-cream/85">Presented by</p>
-              <img src={absoluteAssetUrl(presenterLogo.url)} alt="Al Biernat’s Restaurants" width={1920} height={639} className="block h-auto w-60 max-w-full" decoding="async" />
+              <Button asChild variant="editorial" className="block h-auto w-60 max-w-full rounded-none border-0 bg-transparent p-0 hover:bg-transparent">
+                <a href="https://www.albiernats.com/extended-shop/" target="_blank" rel="noopener noreferrer sponsored" aria-label="Visit Al Biernat’s extended shop">
+                  <img src={absoluteAssetUrl(presenterLogo.url)} alt="Al Biernat’s Restaurants" width={1920} height={639} className="block h-auto w-full" decoding="async" />
+                </a>
+              </Button>
             </div>
           </div>
         </header>
